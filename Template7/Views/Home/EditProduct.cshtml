@@ -1,0 +1,72 @@
+@{
+    ViewData["Title"] = "Thêm sản phẩm";
+    Layout = "~/Views/Shared/_LayoutTemplate.cshtml";
+}
+
+<section class="section-add-product" style="padding: 40px 0; background: #f9f9f9;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+                <div class="panel panel-default" style="box-shadow: 0 4px 18px rgba(0,0,0,0.08);">
+                    <div class="panel-heading" style="background: #fff; border-bottom: 1px solid #e7e7e7;">
+                        <h2 class="panel-title" style="font-size: 24px; margin: 0; color: #333;">Sửa sản phẩm mới</h2>
+                    </div>
+                    <div class="panel-body" style="padding: 30px; background: #fff;">
+                        <form method="post" action="#" class="form-horizontal">
+                            <div class="form-group">
+                                <label class="col-sm-3 control-label" for="ProductName">Tên sản phẩm</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="ProductName" name="ProductName" placeholder="Nhập tên sản phẩm" required />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="col-sm-3 control-label" for="Price">Giá</label>
+                                <div class="col-sm-9">
+                                    <div class="input-group">
+                                        <input type="number" step="0.01" class="form-control" id="Price" name="Price" placeholder="Nhập giá" required />
+                                        <span class="input-group-addon">₫</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="col-sm-3 control-label" for="Category">Danh mục</label>
+                                <div class="col-sm-9">
+                                    <select class="form-control" id="Category" name="Category">
+                                        <option value="">Chọn danh mục</option>
+                                        <option value="Laptop">Laptop</option>
+                                        <option value="Phụ kiện">Phụ kiện</option>
+                                        <option value="Thiết bị mạng">Thiết bị mạng</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="col-sm-3 control-label" for="ImageUrl">Ảnh sản phẩm</label>
+                                <div class="col-sm-9">
+                                    <input type="url" class="form-control" id="ImageUrl" name="ImageUrl" placeholder="URL ảnh (tùy chọn)" />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="col-sm-3 control-label" for="Description">Mô tả</label>
+                                <div class="col-sm-9">
+                                    <textarea class="form-control" id="Description" name="Description" rows="4" placeholder="Mô tả ngắn về sản phẩm"></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-group" style="margin-bottom: 0;">
+                                <div class="col-sm-offset-3 col-sm-9">
+                                    <button type="submit" class="btn btn-primary" style="min-width: 140px;">Submit</button>
+                                    <a href="#" class="btn btn-primary" style="min-width: 140px;">Cancel</a>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

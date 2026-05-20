@@ -1,0 +1,211 @@
+@{ 
+    ViewData["Title"] = "Home Page"; 
+    Layout = "~/Views/Shared/_LayoutTemplate.cshtml"; 
+}
+
+@section Styles {
+    <link rel="stylesheet" type="text/css" href="~/template/styles/bootstrap4/bootstrap.min.css">
+    <link href="~/template/plugins/font-awesome-4.7.0/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link rel="stylesheet" type="text/css" href="~/template/plugins/OwlCarousel2-2.2.1/owl.carousel.css">
+    <link rel="stylesheet" type="text/css" href="~/template/plugins/OwlCarousel2-2.2.1/owl.theme.default.css">
+    <link rel="stylesheet" type="text/css" href="~/template/plugins/OwlCarousel2-2.2.1/animate.css">
+    <link rel="stylesheet" href="~/template/plugins/themify-icons/themify-icons.css">
+    <link rel="stylesheet" type="text/css" href="~/template/plugins/jquery-ui-1.12.1.custom/jquery-ui.css">
+    <link rel="stylesheet" type="text/css" href="~/template/styles/contact_styles.css">
+    <link rel="stylesheet" type="text/css" href="~/template/styles/contact_responsive.css">
+}
+
+<div class="fs_menu_overlay"></div>
+
+<!-- Hamburger Menu -->
+
+<div class="hamburger_menu">
+  <div class="hamburger_close">
+    <i class="fa fa-times" aria-hidden="true"></i>
+  </div>
+  <div class="hamburger_menu_content text-right">
+    <ul class="menu_top_nav">
+      <li class="menu_item has-children">
+        <a href="#">
+          usd
+          <i class="fa fa-angle-down"></i>
+        </a>
+        <ul class="menu_selection">
+          <li><a href="#">cad</a></li>
+          <li><a href="#">aud</a></li>
+          <li><a href="#">eur</a></li>
+          <li><a href="#">gbp</a></li>
+        </ul>
+      </li>
+      <li class="menu_item has-children">
+        <a href="#">
+          English
+          <i class="fa fa-angle-down"></i>
+        </a>
+        <ul class="menu_selection">
+          <li><a href="#">French</a></li>
+          <li><a href="#">Italian</a></li>
+          <li><a href="#">German</a></li>
+          <li><a href="#">Spanish</a></li>
+        </ul>
+      </li>
+      <li class="menu_item has-children">
+        <a href="#">
+          My Account
+          <i class="fa fa-angle-down"></i>
+        </a>
+        <ul class="menu_selection">
+          <li>
+            <a href="#"
+              ><i class="fa fa-sign-in" aria-hidden="true"></i>Sign In</a
+            >
+          </li>
+          <li>
+            <a href="#"
+              ><i class="fa fa-user-plus" aria-hidden="true"></i>Register</a
+            >
+          </li>
+        </ul>
+      </li>
+      <li class="menu_item"><a href="#">home</a></li>
+      <li class="menu_item"><a href="#">shop</a></li>
+      <li class="menu_item"><a href="#">promotion</a></li>
+      <li class="menu_item"><a href="#">pages</a></li>
+      <li class="menu_item"><a href="#">blog</a></li>
+      <li class="menu_item"><a href="#">contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="container contact_container">
+  <div class="row">
+    <div class="col">
+      <!-- Breadcrumbs -->
+
+      <div class="breadcrumbs d-flex flex-row align-items-center">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="active">
+            <a href="#"
+              ><i class="fa fa-angle-right" aria-hidden="true"></i>Product</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Us -->
+
+  <div class="row">
+
+    <div class="col-lg-6 get_in_touch_col">
+      <div class="get_in_touch_contents">
+        <h1>Add Product</h1>
+        <form action="post">
+          <div>
+            <input
+              id="input_name"
+              class="form_input input_name input_ph"
+              type="text"
+              name="name"
+              placeholder="Name"
+              required="required"
+              data-error="Name is required."
+            />
+            <input
+              id="input_email"
+              class="form_input input_email input_ph"
+              type="email"
+              name="email"
+              placeholder="Email"
+              required="required"
+              data-error="Valid email is required."
+            />
+            <input
+              id="input_website"
+              class="form_input input_website input_ph"
+              type="url"
+              name="name"
+              placeholder="Website"
+              required="required"
+              data-error="Name is required."
+            />
+            <textarea
+              id="input_message"
+              class="input_ph input_message"
+              name="message"
+              placeholder="Message"
+              rows="3"
+              required
+              data-error="Please, write us a message."
+            ></textarea>
+          </div>
+          <div>
+            <button
+              id="review_submit"
+              type="submit"
+              class="red_button message_submit_btn trans_300"
+              value="Submit"
+            >
+              Submit
+            </button>
+            <a href="#" class="red_button message_submit_btn trans_300">Cancel</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Newsletter -->
+
+<div class="newsletter">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <div
+          class="newsletter_text d-flex flex-column justify-content-center align-items-lg-start align-items-md-center text-center"
+        >
+          <h4>Newsletter</h4>
+          <p>Subscribe to our newsletter and get 20% off your first purchase</p>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <form action="post">
+          <div
+            class="newsletter_form d-flex flex-md-row flex-column flex-xs-column align-items-center justify-content-lg-end justify-content-center"
+          >
+            <input
+              id="newsletter_email"
+              type="email"
+              placeholder="Your email"
+              required="required"
+              data-error="Valid email is required."
+            />
+            <button
+              id="newsletter_submit"
+              type="submit"
+              class="newsletter_submit_btn trans_300"
+              value="Submit"
+            >
+              subscribe
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+@section Scripts {
+    <script src="~/template/js/jquery-3.2.1.min.js"></script>
+    <script src="~/template/styles/bootstrap4/popper.js"></script>
+    <script src="~/template/styles/bootstrap4/bootstrap.min.js"></script>
+    <script src="~/template/plugins/Isotope/isotope.pkgd.min.js"></script>
+    <script src="~/template/plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+    <script src="~/template/plugins/easing/easing.js"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?v=3.exp&key=AIzaSyCIwF204lFZg1y4kPSIhKaHEXMLYxxuMhA"></script>
+    <script src="~/template/plugins/jquery-ui-1.12.1.custom/jquery-ui.js"></script>
+    <script src="~/template/js/contact_custom.js"></script>
+}

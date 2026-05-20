@@ -1,0 +1,32 @@
+@{
+    ViewData["Title"] = "Home Page";
+    Layout = "~/Views/Shared/_LayoutTemplate.cshtml";
+}
+
+ <div class="main">
+ 	<div class="wrap">
+     <div class="preview-page">
+				  <div class="contact-form">
+				  	<h3>Edit Product</h3>
+					    <form method="post" action="contact-post.html">
+					    	<div>
+						    	<input name="userName" type="text" class="textbox textbox1" value="Name..." onfocus="this.value = '';" onblur="if (this.value == '') {this.value = 'Name...';}" >
+						    	<input name="userEmail" type="text" class="textbox" value="Email..." onfocus="this.value = '';" onblur="if (this.value == '') {this.value = 'Email...';}">
+						    	<input name="usersubject" type="text" class="textbox" value="Subject..." onfocus="this.value = '';" onblur="if (this.value == '') {this.value = 'Subject...';}">
+						    	<div class="clear"></div>
+						    </div>
+						    <div>
+						    	<span><textarea name="userMsg" value="Message:" onfocus="this.value = '';" onblur="if (this.value == '') {this.value = 'Message';}">Message </textarea></span>
+						    </div>
+						   <div>
+						   		<input type="submit" value="Submit"  class="mybutton">
+                                <a href="#" class="mybutton" style="margin-right: 10px;">Cancel</a>
+						   		<div class="clear"></div>
+						  </div>
+					    </form>
+				  </div>
+			  </div>		
+         </div> 
+    </div>
+ </div>
+  

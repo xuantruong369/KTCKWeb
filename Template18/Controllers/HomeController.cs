@@ -23,6 +23,18 @@ public class HomeController : Controller
         return View();
     }
 
+    [HttpGet]
+    public IActionResult AddProduct()
+    {
+        return View();
+    }
+
+    [HttpGet]
+    public IActionResult EditProduct()
+    {
+        return View();
+    }
+
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()
     {
